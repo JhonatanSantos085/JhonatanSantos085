@@ -1,37 +1,13 @@
-- Olá! Eu sou o Jhonatan Santos, Desenvolvedor Backend com foco em Java e Spring Boot, apaixonado por transformar ideias em soluções escaláveis e de alta qualidade.
+<h1 align="center">Olá, eu sou o Jhonatan Santos 👋</h1> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Backend+%7C+Java+%26+Spring+Boot;Especialista+em+APIs+REST;Foco+em+qualidade+e+escalabilidade" alt="Desenvolvedor Backend | Java & Spring Boot" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/jhonatan-santos-48b136258/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <!-- Descomente e coloque seu e-mail se quiser receber contato direto: <a href="mailto:seu-email@exemplo.com"> <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /> </a> --> <img src="https://komarev.com/ghpvc/?username=JhonatanSantos085&style=for-the-badge&color=7aa2f7&label=VISITAS" alt="Visitas ao perfil" /> </p>
+🧑‍💻 Sobre mim
 
-- 🔭 Especialista em APIs REST | Foco em Qualidade
+Desenvolvedor Backend com foco em Java e Spring Boot, apaixonado por transformar ideias em soluções escaláveis e de alta qualidade.
 
-<div>
-  <a href="https://github.com/JhonatanSantos085">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=JhonatanSantos085&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JhonatanSantos085&layout=compact&langs_count=8&theme=tokyonight"/>
-  </a>
-</div>
-
-
-
-<div style="display: inline_block"><br>
-  
-  <img align="center" alt="Jhonatan-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Jhonatan-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Jhonatan-Spring" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
-  <img align="center" alt="Jhonatan-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Jhonatan-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Jhonatan-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Jhonatan-Postman" height="30" width="40" src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg">
-  <img align="center" alt="Jhonatan-Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  
-</div>
-
-  
-## 
-
-<div> 
-  
-  <a href="https://www.linkedin.com/in/jhonatan-santos-48b136258/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
-
-  
-</div>
+🔭 Especialista em APIs REST
+✅ Foco em qualidade de código e boas práticas
+<!-- Bullets opcionais — descomente e preencha os que fizerem sentido: - 🌱 Atualmente estudando: Docker, testes com JUnit/Mockito, mensageria... - 💼 Aberto a oportunidades como Desenvolvedor Backend - 📫 Fale comigo pelo LinkedIn -->
+🛠️ Tecnologias e ferramentas
+<p align="left"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=java,spring,python,js,html,css,postman,git,github&theme=dark" alt="Java, Spring, Python, JavaScript, HTML, CSS, Postman, Git, GitHub" /> </a> </p> <!-- Para adicionar mais tecnologias, inclua o id na lista "i=" acima. Exemplos: maven, docker, postgres, mysql, linux, idea, ts, react Lista completa: https://github.com/tandpfun/skill-icons#icons-list -->
+📊 Estatísticas
+<p align="center"> <a href="https://github.com/JhonatanSantos085?tab=repositories"> <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=JhonatanSantos085&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub" /> </a> <a href="https://github.com/JhonatanSantos085?tab=repositories"> <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JhonatanSantos085&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" /> </a> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=JhonatanSantos085&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" /> </p> <!-- ### 🚀 Projetos em destaque Descomente e troque NOME-DO-REPO pelos seus melhores projetos (ideal: 2 a 4). <p align="center"> <a href="https://github.com/JhonatanSantos085/NOME-DO-REPO"> <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=JhonatanSantos085&repo=NOME-DO-REPO&theme=tokyonight&hide_border=true" alt="NOME-DO-REPO" /> </a> <a href="https://github.com/JhonatanSantos085/OUTRO-REPO"> <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=JhonatanSantos085&repo=OUTRO-REPO&theme=tokyonight&hide_border=true" alt="OUTRO-REPO" /> </a> </p> -->
+<p align="center"> <i>Obrigado pela visita! ⭐ Fique à vontade para explorar meus repositórios.</i> </p>
